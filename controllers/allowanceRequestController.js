@@ -58,7 +58,7 @@ export const getRequests = async (req, res) => {
   }
 };
 
-// ✅ Update request status (Approved / Rejected) + notify employee
+
 export const updateRequestStatus = async (req, res) => {
   try {
     const { requestId } = req.params;
